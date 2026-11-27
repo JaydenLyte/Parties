@@ -97,7 +97,7 @@ Whether you play alone or with friends, Parties lets you customize your interfac
       </td>
       <td style="vertical-align: middle;">
         <span style="font-size: 1.25em; font-weight: bold;">Special Spell Tagging</span><br/><br/>
-        Keeps offensive spells from locking onto teammates with a new Hostile Spell tag. Attacks, projectiles, and hostile status effects won't affect allies while friendly fire is turned off.
+        Spells aim past teammates while friendly fire is turned off, so offensive spells can't lock onto allies. Heals and buffs in the Support Spell tag still can. Attacks, projectiles, and hostile status effects won't affect allies either.
       </td>
     </tr>
     <tr>
@@ -107,6 +107,15 @@ Whether you play alone or with friends, Parties lets you customize your interfac
       <td style="vertical-align: middle;">
         <span style="font-size: 1.25em; font-weight: bold;">In-Game Tutorial</span><br/><br/>
         The /party help menu has been completely overhauled with a new informational window. It features clear guides on templates, frame and party settings, plus visual tutorial sequences to help you get started.
+      </td>
+    </tr>
+    <tr>
+      <td align="center" style="width: 30%; max-width: 256px; min-width: 96px; vertical-align: middle;">
+        <img src="https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/feature/feature_9.png" alt="Overlay Manager Preview" style="width: 100%; max-width: 256px; height: auto; display: block;"/>
+      </td>
+      <td style="vertical-align: middle;">
+        <span style="font-size: 1.25em; font-weight: bold;">Overlay Manager</span><br/><br/>
+        Move, scale, anchor, or hide vanilla overlays like the hotbar, health, and boss bar, plus supported overlays from other mods. Find them sorted by mod in the HUD editor's overlay list (press Home to open it directly).
       </td>
     </tr>
   </tbody>
@@ -145,7 +154,7 @@ These are all the integrations planned, being worked on, and implemented since 2
     </tr>
     <tr>
       <td><strong>Xaero's Minimap</strong></td>
-      <td>Minimap UI integration, party tracking, map syncing(?)</td>
+      <td>Minimap UI integration (done), party tracking, map syncing(?)</td>
       <td align="center" style="font-size: 1.1em;">⏳</td>
     </tr>
     <tr>
@@ -185,8 +194,8 @@ These are all the integrations planned, being worked on, and implemented since 2
     </tr>
     <tr>
       <td><strong>FTB Teams</strong></td>
-      <td>Team Syncing, quest progress syncing</td>
-      <td align="center" style="font-size: 1.1em;">📋</td>
+      <td>Team Syncing (done), quest progress syncing</td>
+      <td align="center" style="font-size: 1.1em;">⏳</td>
     </tr>
     <tr>
       <td><strong>Open Parties and Claims</strong></td>
@@ -210,7 +219,6 @@ These are all the integrations planned, being worked on, and implemented since 2
 
 ### Platform & Version Notes
 
-* **Fabric:** Currently Forge and NeoForge only; Fabric is planned for future updates.
 * **Backports:** No backports planned; development targets modern releases first. After the in-progress mod support is added, a port to 1.21.1 will be released.
 
 
@@ -257,6 +265,10 @@ These are all the commands currently available for the Parties mod. Do note that
     <tr>
       <td style="vertical-align: top;"><strong>/parties promote 'player'</strong></td>
       <td style="vertical-align: top;">Transfers leadership to another player. If the leader is offline, leadership may automatically be transferred depending on settings in parties-common.toml.</td>
+    </tr>
+    <tr>
+      <td style="vertical-align: top;"><strong>/parties friendlyfire</strong></td>
+      <td style="vertical-align: top;">Toggles friendly fire for your party, or sets it directly with on/off. Can only be done by the party leader, and can only be turned on if the server allows it.</td>
     </tr>
     <tr>
       <td style="vertical-align: top;"><strong>/parties help</strong></td>
@@ -343,6 +355,23 @@ Parties comes bundled with several configuration files ranging from hud and mod 
     <br/>
     <p>You can rebind keys for both menus anytime in Minecraft's Options → Controls menu.</p>
   </blockquote>
+  <h3>What exactly does Friendly-Fire Protection cover?</h3>
+  <blockquote>
+    <p>When friendly fire is turned off, party members (plus vanilla scoreboard teammates and FTB Teams allies) are protected from far more than just direct melee hits:</p>
+    <br/>
+    <p>- Melee attacks and sweeping edge hits.</p>
+    <p>- Projectiles like arrows, tridents, and fireballs, traced back to whoever fired them.</p>
+    <p>- Tamed pets (wolves, cats) won't attack or target allies, and allies can't hurt your pets.</p>
+    <p>- Mounts and leashed mobs share the protection of their rider or leash holder.</p>
+    <p>- Magic entities like Evoker Fangs and Vexes are traced back to their caster.</p>
+    <p>- Lightning summoned with a Channeling trident is traced back to the thrower.</p>
+    <p>- Explosions and other indirect damage, such as TNT or Respawn Anchors, are traced back to whoever set them off.</p>
+    <p>- Negative effects from splash potions, lingering clouds, and other sources won't apply to allies, while beneficial effects still do.</p>
+    <p>- Iron's Spells: offensive spells can't hit or lock onto allies, and summons are treated as their caster. Support spells can still target teammates.</p>
+    <p>- Ars Nouveau: familiars are treated as their owner.</p>
+    <br/>
+    <p>The friendly-fire setting itself lives in dynamics-common.toml. The special cases (projectiles, pets, mounts, leashes, magic entities, lightning, and indirect damage) can each be toggled in core-common.toml, and the effect and mod-specific protections can be toggled in modules.properties.</p>
+  </blockquote>
   <h3>The mod is conflicting with another mod or causing a crash!</h3>
   <blockquote>
     <p>Please open an issue on the Issue Tracker and attach your crash log (crash-reports or latest.log).</p>
@@ -355,7 +384,7 @@ Parties comes bundled with several configuration files ranging from hud and mod 
   </blockquote>
   <h3>Is there a Fabric version?</h3>
   <blockquote>
-    <p>Not at the moment. Current focus is locked on Forge and NeoForge, but Fabric is definitely on the radar for later.</p>
+    <p>Not at the moment. A Fabric version would be coming very soon.</p>
   </blockquote>
   <h3>Can you backport to older Minecraft versions?</h3>
   <blockquote>
