@@ -9,6 +9,6 @@
     "2.1.0": "Layout color & bar changes, tracker updates. Layout version 1 (beta unsupported)",
     "2.2.0": "Resolved server crash with the Mana Module. Added Cast bar integration for Iron's Spells.",
     "2.3.0": "Ars Nouveau mana integration, interactive tutorials, layouts renamed to templates with an editor link system, vanilla-style effect icons with progress bars, undo/redo in color pickers. Fixed a dedicated server crash and several tracker/sync issues.",
-    "2.4.0": "FTB Teams and Xaero's Minimap support, party toasts, movable vanilla and modded HUD overlays, reworked friendly fire (/party friendlyfire), Iron's Spells support-spell tag. Fixes the invisible-player and enchant-glint crashes/rendering bugs from 2.1.0-2.3.0."
+    "2.4.0": "FTB Teams and Xaero's Minimap support, party toasts, movable vanilla and modded HUD overlays, reworked friendly fire (/party friendlyfire), Iron's Spells support-spell tag. Fixes the invisible-player and enchant-glint crashes/rendering bugs from earlier versions."
   }
 }
