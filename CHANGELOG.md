@@ -1,3 +1,39 @@
+## 2026-12-11 — Multi-Loader Support, Clearer FTB Teams Support & Faster Party Syncing
+
+The multi-version update! This update also makes FTB Teams servers less confusing, makes your teammates' stats update faster, and fixes several other HUD and sync issues.
+
+## Parties Version 2.4.0 -> 2.4.1
+
+### New Loaders & Versions
+- Parties will be available on Fabric 1.20.1, and followed up on NeoForge 1.21.1 and Fabric 1.21.1, with the same party HUD, HUD editor, templates, overlay manager, trackers, XP sharing and friendly fire, etc...just like on Forge!
+- Mod support (FTB Teams, Iron's Spells, Ars Nouveau and Xaero's Minimap) is Forge 1.20.1 only for now, and is coming to the other versions in later updates.
+- On Fabric, a notice explaining that the mod is required on both sides was made to prevent breaking things.
+
+### Mod Support (Forge 1.20.1)
+- When a server uses FTB Teams for parties, the `/party` commands now tell you parties are managed by FTB Teams instead of failing without a reason and admins are told how to change this/turn it off.
+- The server log notes at startup when FTB Teams is synced with parties, and the tutorial's Commands tab is shown again with a note about this as well.
+- `/party friendlyfire` still works with FTB Teams syncing, though! (Not new, just wan't to reiterate!)
+- Servers and clients with different compatibility modules turned on (for example, Iron's Spells support enabled on only one side) now work together instead of breaking party data (packet order, display, etc). HUD elements the server can't provide are hidden, and the HUD editor lists them as "Not provided by this server". Still not recommended though! modules.properties should be the same between client and server.
+- Fixed teammates' Ars Nouveau mana showing more than their max (like 252/250).
+
+### Party HUD
+- Teammates' stats now update twice as fast and big changes (like losing 8 hearts) is updated instantly.
+
+### Fixes
+- Fixed saturation on your own frame no longer updating correctly.
+- Fixed heart, hunger and mana icons filling differently while animating than when still.
+- Fixed teammates' stats pausing for a while after they respawn or leave the End.
+- Fixed clicking an element in the HUD editor's element list sometimes opening the wrong settings.
+- Fixed the HUD editor's undo and redo tooltips missing some translated text.
+- Fixed teammates' heads sometimes showing a default skin while their real skin was still loading.
+- Fixed screen edge trackers drawing behind the party HUD.
+- Fixed hovering a teammate's tracker in the world not lining up with their name bubble.
+- Fixed the dimension icon drawing over things it shouldn't.
+
+Editor Template Version: **1** _(No Changes)_
+
+---
+
 ## 2026-11-26 — FTB Teams Support, Party Toasts & Movable HUD Overlays
 
 This update brings FTB Teams support, party toasts, Xaero's Minimap support, and the ability to move almost any part of your HUD, including other mods' overlays. Friendly fire has been fully integrated, and a lot of the mod was rebuilt behind the scenes so it can come to more loaders and Minecraft versions later on. It also fixes several issues.
