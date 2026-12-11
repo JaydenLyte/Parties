@@ -12,7 +12,7 @@ The multi-version update! This update also makes FTB Teams servers less confusin
 ### Mod Support (Forge 1.20.1)
 - When a server uses FTB Teams for parties, the `/party` commands now tell you parties are managed by FTB Teams instead of failing without a reason and admins are told how to change this/turn it off.
 - The server log notes at startup when FTB Teams is synced with parties, and the tutorial's Commands tab is shown again with a note about this as well.
-- `/party friendlyfire` still works with FTB Teams syncing, though! (Not new, just wan't to reiterate!)
+- `/party friendlyfire` still works with FTB Teams syncing, though! (Not new, just want to reiterate!)
 - Servers and clients with different compatibility modules turned on (for example, Iron's Spells support enabled on only one side) now work together instead of breaking party data (packet order, display, etc). HUD elements the server can't provide are hidden, and the HUD editor lists them as "Not provided by this server". Still not recommended though! modules.properties should be the same between client and server.
 - Fixed teammates' Ars Nouveau mana showing more than their max (like 252/250).
 
