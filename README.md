@@ -4,10 +4,9 @@
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/parties"><img src="https://img.shields.io/curseforge/dt/358243?logo=curseforge&logoColor=white&color=f16436" alt="Downloads" /></a>
-  <a href="https://www.curseforge.com/minecraft/mc-mods/parties/files"><img src="https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/badges/version.svg" alt="Version 2.5.0" /></a>
-  <img src="https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/badges/forge.svg" alt="Forge 1.20.1" />
-  <img src="https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/badges/neoforge.svg" alt="NeoForge 1.21.1" />
-  <img src="https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/badges/fabric.svg" alt="Fabric 1.20.1, 1.21.1" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJaydenLyte%2FParties%2Fmain%2Fimg%2Fbadges%2Fforge.json" alt="Forge 1.20.1" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJaydenLyte%2FParties%2Fmain%2Fimg%2Fbadges%2Fneoforge.json" alt="NeoForge 1.21.1" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FJaydenLyte%2FParties%2Fmain%2Fimg%2Fbadges%2Ffabric.json" alt="Fabric 1.20.1, 1.21.1" />
   <img src="https://img.shields.io/badge/Required-Client_%26_Server-blue?style=flat" alt="Required on client and server" />
   <a href="https://github.com/JaydenLyte/Parties/issues"><img src="https://img.shields.io/badge/GitHub-Issues-238636?logo=github&logoColor=white" alt="GitHub Issues" /></a>
   <img src="https://img.shields.io/badge/License-All_Rights_Reserved-red" alt="License" />
