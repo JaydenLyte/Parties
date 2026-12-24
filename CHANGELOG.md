@@ -1,36 +1,86 @@
-## 2026-12-11 — Multi-Loader Support, Clearer FTB Teams Support & Faster Party Syncing
+## 2026-12-23 — NeoForge 1.21.1, Vanilla-Style Bars, More Tutorials, and Better Invisible Allies
 
-The multi-version update! This update also makes FTB Teams servers less confusing, makes your teammates' stats update faster, and fixes several other HUD and sync issues.
+Parties is now on NeoForge 1.21.1 with the same features and mod support as Forge 1.20.1. This update also adds the missing vanilla option for bars, complete template files (more than just the preset code) and new tutorials. Invisible teammates now look right in the world and in your inventory too (new support module).
+
+### Parties Version 2.4.1 -> 2.5.0
+
+### New Versions
+
+*   Parties is now available on **NeoForge 1.21.1**. The party HUD, HUD editor, templates, trackers, XP sharing and friendly fire all work just like on Forge 1.20.1.
+*   Iron's Spells, Ars Nouveau, Xaero's Minimap and FTB Teams support are all included on NeoForge 1.21.1.
+*   If the server is missing Parties or has a different version, you get a clear message instead of joining with broken party data.
+
+### Mod Support
+
+*   **AppleSkin** now gives the saturation outline on party hunger icons its own look.
+*   **AppleSkin** overlays on NeoForge 1.21.1 now move and hide together with the vanilla health and hunger bars in the HUD editor.
+
+### Party HUD
+
+*   New **Vanilla** bar mode lets health, hunger and other bars show as vanilla-style icon rows with their own settings.
+
+### Invisible Teammates
+
+*   When you or a teammate is invisible the faded ghost now wears its armor properly. The body no longer shows through it in the world or in your inventory.
+*   The ghost in your inventory can now be turned off with `ui.inventory_ghost` in modules.properties which would bring vanilla's floating armor back.
+*   Ghosts and the paper doll now hold up even better (than 2.4.0) with mods that add their own enchantment glint or other render layers.
+
+### Templates
+
+*   Templates can now be saved as complete files. Templates with custom text are too big for a share code, so the Copy button now tells you and points you to the file instead.
+
+### Help & Tutorials
+
+*   New tutorials for party basics, the party tracker and building your first template. Start them from `/party help` or `/party tutorial`.
+*   The HUD editor and Template Editor tutorials now cover more of each screen like the main menu, configuration window, category list, and more.
+*   Tutorials can now point out more than one thing on screen at a time.
+
+### Fixes
+
+*   Fixed the Template Editor preview not updating where you can hover and click after you resize or move an element.
+*   Fixed tooltips in Parties screens stacking on top of each other making only the most useful one shows now.
+*   Fixed console commands that need a player failing without saying why.
+
+Editor Template Version: **1** *(No Changes)*
+
+---
+
+## 2026-12-11 — Clearer FTB Teams Support & Faster Party Syncing, and Fabric 1.20.1
+
+Parties comes to Fabric 1.20.1! This update also makes FTB Teams servers less confusing and makes your teammates' stats update faster. It fixes several other HUD and syncing issues too.
 
 ## Parties Version 2.4.0 -> 2.4.1
 
-### New Loaders & Versions
-- Parties will be available on Fabric 1.20.1, and followed up on NeoForge 1.21.1 and Fabric 1.21.1, with the same party HUD, HUD editor, templates, overlay manager, trackers, XP sharing and friendly fire, etc...just like on Forge!
-- Mod support (FTB Teams, Iron's Spells, Ars Nouveau and Xaero's Minimap) is Forge 1.20.1 only for now, and is coming to the other versions in later updates.
-- On Fabric, a notice explaining that the mod is required on both sides was made to prevent breaking things.
+### New Versions
 
-### Mod Support (Forge 1.20.1)
-- When a server uses FTB Teams for parties, the `/party` commands now tell you parties are managed by FTB Teams instead of failing without a reason and admins are told how to change this/turn it off.
-- The server log notes at startup when FTB Teams is synced with parties, and the tutorial's Commands tab is shown again with a note about this as well.
-- `/party friendlyfire` still works with FTB Teams syncing, though! (Not new, just want to reiterate!)
-- Servers and clients with different compatibility modules turned on (for example, Iron's Spells support enabled on only one side) now work together instead of breaking party data (packet order, display, etc). HUD elements the server can't provide are hidden, and the HUD editor lists them as "Not provided by this server". Still not recommended though! modules.properties should be the same between client and server.
-- Fixed teammates' Ars Nouveau mana showing more than their max (like 252/250).
+*   Parties is now available on **Fabric 1.20.1**. The party HUD, HUD editor, templates, overlay manager, trackers, XP sharing and friendly fire all work just like on Forge.
+*   Xaero's Minimap support is included on Fabric. Other mod support is Forge only for now, but will definitely come soon.
+*   Parties is needed on both the server and the client on fabric as well. If one side is missing it you get a clear message instead of joining with broken party data.
+
+### Mod Support
+
+*   When a server uses FTB Teams for parties the `/party` commands now tell you parties are managed by FTB Teams instead of failing without a reason. Admins are told how to change this or turn it off.
+*   The server log now mentions at startup when FTB Teams is running parties. The tutorial's Commands tab shows a note about this too.
+*   `/party friendlyfire` still works with FTB Teams though! (Not new, just want to reiterate!)
+*   Servers and clients with different mod support turned on now work together instead of breaking party data. For example Iron's Spells support might only be on for one side. HUD elements the server can't provide are hidden and show as "Not provided by this server" in the HUD editor. Still not recommended though! Both sides should use the same modules.properties.
+*   Fixed teammates' Ars Nouveau mana showing more than their max (like 252/250).
 
 ### Party HUD
-- Teammates' stats now update twice as fast and big changes (like losing 8 hearts) is updated instantly.
+
+*   Teammates' stats now update twice as fast. Big changes like losing 8 hearts show up instantly.
 
 ### Fixes
-- Fixed saturation on your own frame no longer updating correctly.
-- Fixed heart, hunger and mana icons filling differently while animating than when still.
-- Fixed teammates' stats pausing for a while after they respawn or leave the End.
-- Fixed clicking an element in the HUD editor's element list sometimes opening the wrong settings.
-- Fixed the HUD editor's undo and redo tooltips missing some translated text.
-- Fixed teammates' heads sometimes showing a default skin while their real skin was still loading.
-- Fixed screen edge trackers drawing behind the party HUD.
-- Fixed hovering a teammate's tracker in the world not lining up with their name bubble.
-- Fixed the dimension icon drawing over things it shouldn't.
 
-Editor Template Version: **1** _(No Changes)_
+*   Fixed saturation on your own frame not updating.
+*   Fixed heart, hunger and mana icons filling differently while animating than when still.
+*   Fixed clicking an element in the HUD editor's element list sometimes opening the wrong settings.
+*   Fixed the HUD editor's undo and redo tooltips missing some text.
+*   Fixed teammates' heads sometimes showing a default skin while their real skin was still loading.
+*   Fixed screen edge trackers drawing behind the party HUD.
+*   Fixed hovering a teammate's tracker in the world not lining up with their name bubble.
+*   Fixed the dimension icon drawing over things it shouldn't.
+
+Editor Template Version: **1** *(No Changes)*
 
 ---
 
