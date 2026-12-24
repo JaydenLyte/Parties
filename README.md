@@ -12,6 +12,8 @@
   <img src="https://img.shields.io/badge/License-All_Rights_Reserved-red" alt="License" />
 </p>
 
+<br>
+
 Gather your party and conquer your world together! Parties puts your teammates on screen so you always know how they're doing, and adds the party features a group adventure needs. Make the frames look however you like, then share your design with friends or include it in a modpack.
 
 - Move, resize and restyle the player and party frames, or hide what you don't use, including other overlays, too!
@@ -23,13 +25,21 @@ Gather your party and conquer your world together! Parties puts your teammates o
 
 ![Features](https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/title_features.png)
 
+<div class="spoiler">
+
 <p align="center"><img src="https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/features.png" alt="In-Game Tutorial, HUD Editor, Overlay Manager, Template Creator, Modded Elements, Player Tracking, XP Sharing, Friendly Fire Protection, Special Spell Tagging" /></p>
+
+</div>
 
 ---
 
 ![Roadmap & Support](https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/title_support.png)
 
+<div class="spoiler">
+
 <p align="center"><img src="https://cdn.jsdelivr.net/gh/JaydenLyte/Parties@main/img/mod-support.png" alt="AppleSkin (Implemented), Ars Nouveau (Implemented), Iron's Spells (Implemented), Epic Fight (In Progress), FTB Teams (In Progress), Xaero's Minimap (In Progress), Cold Sweat (Planned), Game Stages (Planned), Homeostatic (Planned), JEED (Planned), Open PAC (Planned), Thirst Was Taken (Planned), Tough as Nails (Planned), Voice Chat (Planned), Yet Another Thirst (Planned)" /></p>
+
+</div>
 
 ---
 

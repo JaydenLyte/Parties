@@ -1,3 +1,23 @@
+## 2026-12-24 — Forge 1.20.1 Gets 2.5 & Older Iron's Spells Support
+
+Forge 1.20.1 goes straight from 2.4.1 to 2.5.1, so everything in 2.5.0 below is new there too. This update also lets
+Parties work with much older versions of Iron's Spells and stops summons from fighting your teammates.
+
+### Parties Version 2.5.0 -> 2.5.1
+
+#### Mod Support
+
+* **Iron's Spells** now works back to version 3.1.3. Summons, cast bars, mana and ally protection all work on older
+  versions of Iron's Spells. (For Forge 1.20.1 only, 1.21.1 works just fine)
+
+#### Fixes
+
+* Pets and summons now stop attacking a new teammate once their attack is blocked. They kept swinging at them before but this only happened when the teammate was created *after* they were locked onto that target.
+
+Editor Template Version: **1** *(No Changes)*
+
+---
+
 ## 2026-12-23 — NeoForge 1.21.1, Vanilla-Style Bars, More Tutorials, and Better Invisible Allies
 
 Parties is now on NeoForge 1.21.1 with the same features and mod support as Forge 1.20.1. This update also adds the missing vanilla option for bars, complete template files (more than just the preset code) and new tutorials. Invisible teammates now look right in the world and in your inventory too (new support module).
